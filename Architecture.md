@@ -13,3 +13,5 @@
 
 ## ERD
 <img width="811" alt="스크린샷 2021-11-28 오후 11 28 36" src="https://user-images.githubusercontent.com/60090391/143772121-bcc68b34-a80a-4de9-8cdb-fdf052812147.png">
+
+- 보통은 id값으로 넣는 게 일반적이라고 생각하지만, 주어진 요구사항에서 user의 id를 string값을 넣기를 원하고 있어서 딱히 foreign key로 연결하지 않고 독립된 테이블로 구성했습니다.
