@@ -1,3 +1,7 @@
+### Swagger url
+http://49.50.165.172/api/
+
+<br>
 
 ### POST `/users`
 ```ts
